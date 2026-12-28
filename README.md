@@ -222,7 +222,7 @@ This project is developed for educational and learning purposes.
 **Harsha vardhini Bommineni**
 
 GitHub:
-[https://github.com/mastani26](https://github.com/mastani26)
+[https://github.com/harshabommineni25](https://github.com/harshabommineni25)
 
 ---
 
